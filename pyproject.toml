@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-dedup"
+version = "0.1.0"
+description = "Find near-duplicate RAG chunks with MinHash + LSH before indexing"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sri Ruthuhasa Komma" }]
+
+[tool.setuptools]
+packages = ["rag_dedup"]
